@@ -1,0 +1,20 @@
+{
+  "name": "summer-math-learning",
+  "interface": {
+    "displayName": "Summer Math Learning"
+  },
+  "plugins": [
+    {
+      "name": "summer-math-test-coach",
+      "source": {
+        "source": "local",
+        "path": "./plugins/summer-math-test-coach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

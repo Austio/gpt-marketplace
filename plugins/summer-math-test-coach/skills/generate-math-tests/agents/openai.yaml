@@ -1,0 +1,4 @@
+interface:
+  display_name: "Summer Math Test Coach"
+  short_description: "Create, administer, and grade summer math tests"
+  default_prompt: "Use $generate-math-tests to give me a practice test for the First Assessment."

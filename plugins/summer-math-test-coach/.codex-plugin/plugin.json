@@ -1,0 +1,22 @@
+{
+  "name": "summer-math-test-coach",
+  "version": "0.3.0",
+  "description": "Generate, administer, grade, and explain practice tests from a verified summer math study bank.",
+  "author": {
+    "name": "Austin"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Summer Math Test Coach",
+    "shortDescription": "Practice tests for Summer Math 1 modules.",
+    "longDescription": "Creates accurate practice tests by module or course group, runs interactive quizzes, grades responses, and explains missed concepts using the bundled verified study bank.",
+    "developerName": "Austin",
+    "category": "Education",
+    "capabilities": ["Interactive", "Assessment", "Tutoring"],
+    "defaultPrompt": [
+      "Give me a 10-question practice test for Section 8.3.",
+      "Quiz me one question at a time for the Second Assessment.",
+      "Grade my answers and explain what I missed."
+    ]
+  }
+}
